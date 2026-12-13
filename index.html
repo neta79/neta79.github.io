@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Andrea Gronchi — developer. Portfolio and personal projects.">
+  <title>Andrea Gronchi</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f5;
+      --text: #1a1a1a;
+      --muted: #5c5c5c;
+      --accent: #2563eb;
+      --card: #ffffff;
+      --border: #e3e3e0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --text: #f0f0ee;
+        --muted: #a3a3a0;
+        --card: #1c1c1c;
+        --border: #2e2e2d;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+    header { margin-bottom: 3rem; }
+    h1 { font-size: 2.25rem; line-height: 1.2; margin-bottom: 0.5rem; }
+    .tagline { color: var(--muted); font-size: 1.1rem; }
+    nav { display: flex; gap: 1.25rem; margin-top: 1.5rem; flex-wrap: wrap; }
+    nav a, .card a { color: var(--accent); text-decoration: none; }
+    nav a:hover, .card a:hover { text-decoration: underline; }
+    section { margin-bottom: 2.5rem; }
+    h2 { font-size: 1.3rem; margin-bottom: 0.75rem; }
+    p { margin-bottom: 0.75rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+    }
+    footer { color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); padding-top: 1.25rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Andrea Gronchi</h1>
+      <p class="tagline">Developer. I build software and personal projects for the web.</p>
+      <nav>
+        <a href="https://github.com/neta79">GitHub</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          I'm Andrea Gronchi, a developer interested in building useful,
+          well-crafted software. This page is my personal corner of the web:
+          a place to collect my work and link to my projects.
+        </p>
+        <p>
+          I enjoy working on personal projects, learning new tools, and
+          publishing what I build so others can use and learn from it.
+        </p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="card">
+          <p>
+            My code and experiments live on
+            <a href="https://github.com/neta79">GitHub (@neta79)</a> —
+            that's the best place to browse what I'm working on.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          The easiest way to reach me is through
+          <a href="https://github.com/neta79">GitHub</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Andrea Gronchi</p>
+    </footer>
+  </div>
+</body>
+</html>
